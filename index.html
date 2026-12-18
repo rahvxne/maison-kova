@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f5f2ed" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>MAISON KOVA — Collection 04 // Kinetic Form</title>
+  <meta
+    name="description"
+    content="Maison Kova is a contemporary architectural clothing house crafting sculptural outerwear, tailoring, and heavyweight knitwear."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Syne:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgress"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links nav-links--left" aria-label="Primary navigation">
+        <a href="#collection" class="nav-link">Collection</a>
+        <a href="#film" class="nav-link">Film</a>
+        <a href="#silhouette" class="nav-link">Silhouette</a>
+      </nav>
+
+      <a href="#hero" class="brand-logo" aria-label="Maison Kova Home">
+        <span class="brand-logo__main">MAISON KOVA</span>
+        <span class="brand-logo__sub">MILAN · KYOTO</span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-links nav-links--right" aria-label="Secondary navigation">
+          <a href="#atelier" class="nav-link">Atelier</a>
+          <a href="#capsule" class="nav-link">Shop</a>
+        </nav>
+
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle dark or light mode"
+          aria-pressed="false"
+        >
+          <span class="theme-toggle__icon" aria-hidden="true"></span>
+          <span class="theme-toggle__label">Dark</span>
+        </button>
+
+        <button class="bag-trigger" id="bagTrigger" aria-label="Open shopping bag">
+          <span class="bag-trigger__label">Bag</span>
+          <span class="bag-trigger__count" id="bagCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-close-drawer></div>
+    <nav class="mobile-drawer__panel" aria-label="Mobile navigation">
+      <div class="mobile-drawer__head">
+        <span class="mono-tag">INDEX // 04</span>
+        <button class="icon-close" data-close-drawer aria-label="Close menu">&times;</button>
+      </div>
+      <ul class="mobile-drawer__list">
+        <li><a href="#hero" class="mobile-drawer__link" data-close-drawer>01 &mdash; Campaign</a></li>
+        <li><a href="#film" class="mobile-drawer__link" data-close-drawer>02 &mdash; Campaign Film</a></li>
+        <li><a href="#collection" class="mobile-drawer__link" data-close-drawer>03 &mdash; Lookbook</a></li>
+        <li><a href="#silhouette" class="mobile-drawer__link" data-close-drawer>04 &mdash; Silhouette Study</a></li>
+        <li><a href="#atelier" class="mobile-drawer__link" data-close-drawer>05 &mdash; The Atelier</a></li>
+        <li><a href="#capsule" class="mobile-drawer__link" data-close-drawer>06 &mdash; Shop Capsule</a></li>
+      </ul>
+      <div class="mobile-drawer__foot">
+        <button class="mobile-theme-btn" id="mobileThemeToggle" type="button">
+          <span class="mono-tag">APPEARANCE</span>
+          <strong id="mobileThemeText">Switch to Dark Mode</strong>
+        </button>
+        <p class="mono-tag">AUTUMN / WINTER 2026</p>
+        <p class="mobile-drawer__meta">Via Solferino 18, Milano &middot; Nakagyo Ward, Kyoto</p>
+      </div>
+    </nav>
+  </div>
+
+  <main id="mainContent">
+    <!-- SECTION 1: HERO PARALLAX -->
+    <section class="hero" id="hero">
+      <div class="hero__media" data-parallax="0.32" data-parallax-scale="1.06">
+        <img
+          src="assets/hero.jpg"
+          alt="Model in Maison Kova oversized architectural camel-taupe wool trench coat against travertine stone"
+          class="hero__img"
+        />
+        <div class="hero__scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__overlay">
+        <div class="hero__meta-row" data-fade-scroll>
+          <span class="mono-tag">COLLECTION 04 // AW26</span>
+          <span class="mono-tag hero__coords">45.4642&deg; N, 9.1900&deg; E</span>
+        </div>
+
+        <div class="hero__headline-wrap" data-parallax="-0.14">
+          <p class="hero__eyebrow" id="heroEyebrow">Architectural Tailoring &amp; Drapery</p>
+          <h1 class="hero__title" id="heroTitle">
+            <span class="line"><span><span class="morph-word" data-morph-word>Form</span></span></span>
+            <span class="line"><span><em class="morph-word" data-morph-word>in</em> <span class="morph-word" data-morph-word>Motion</span></span></span>
+          </h1>
+          <p class="hero__subtitle">
+            Sculptural outerwear, Kyoto-milled virgin wool, and fluid silhouettes engineered to move with quiet permanence.
+          </p>
+          <div class="hero__actions">
+            <a href="#capsule" class="btn btn--primary">Explore Capsule 04</a>
+            <a href="#silhouette" class="btn btn--ghost">Silhouette Study</a>
+          </div>
+        </div>
+
+        <a href="#marquee" class="scroll-cue" data-fade-scroll aria-label="Scroll down to explore">
+          <span class="scroll-cue__text">Scroll to descend</span>
+          <span class="scroll-cue__line"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 2: KINETIC SCROLL MARQUEE -->
+    <section class="marquee-band" id="marquee" aria-label="Collection highlights">
+      <div class="marquee-track" data-scroll-x="-0.2">
+        <span>ARCHITECTURAL OUTERWEAR</span>
+        <span class="dot">&bull;</span>
+        <span>KYOTO VIRGIN WOOL</span>
+        <span class="dot">&bull;</span>
+        <span>COLLECTION 04</span>
+        <span class="dot">&bull;</span>
+        <span>HAND-FINISHED TAILORING</span>
+        <span class="dot">&bull;</span>
+        <span>ARCHITECTURAL OUTERWEAR</span>
+        <span class="dot">&bull;</span>
+        <span>KYOTO VIRGIN WOOL</span>
+      </div>
+      <div class="marquee-track marquee-track--outline" data-scroll-x="0.16" aria-hidden="true">
+        <span>SILENCE IN STRUCTURE</span>
+        <span class="dot">&bull;</span>
+        <span>MILAN ATELIER</span>
+        <span class="dot">&bull;</span>
+        <span>HEAVYWEIGHT CASHMERE</span>
+        <span class="dot">&bull;</span>
+        <span>RAW SELVEDGE LINEN</span>
+        <span class="dot">&bull;</span>
+        <span>SILENCE IN STRUCTURE</span>
+        <span class="dot">&bull;</span>
+        <span>MILAN ATELIER</span>
+      </div>
+    </section>
+
+    <!-- SECTION 2B: CAMPAIGN FILM (TOPOGRAPHY CURSOR STAGE) -->
+    <section class="section film" id="film">
+      <div class="container">
+        <div class="film__head" data-reveal>
+          <div>
+            <span class="mono-tag">01 // CAMPAIGN FILM</span>
+            <h2 class="section-title">Kinetic <em>Terrain</em> Study</h2>
+          </div>
+          <p class="section-desc">
+            Move across the frame to trace elevation contours. Place your video file at
+            <code>assets/campaign-film.mp4</code> to replace the preview poster.
+          </p>
+        </div>
+
+        <div class="video-stage" id="videoStage" data-cursor="video" data-reveal>
+          <video
+            id="campaignVideo"
+            class="video-stage__video"
+            playsinline
+            muted
+            loop
+            preload="metadata"
+            poster="assets/hero.jpg"
+          >
+            <source src="assets/campaign-film.mp4" type="video/mp4" />
+          </video>
+
+          <!-- Real-time topographic contour canvas triggered by cursor movement -->
+          <canvas class="video-stage__topo" id="videoTopoCanvas" aria-hidden="true"></canvas>
+
+          <div class="video-stage__scrim" aria-hidden="true"></div>
+
+          <div class="video-stage__hud">
+            <span class="mono-tag mono-tag--light">COLLECTION 04 // MOTION ARCHIVE</span>
+            <div class="video-stage__controls">
+              <button type="button" class="video-ctrl-btn" id="videoPlayBtn" aria-label="Play or pause campaign film">
+                Play Film
+              </button>
+              <button type="button" class="video-ctrl-btn" id="videoMuteBtn" aria-label="Mute or unmute campaign film">
+                Unmute
+              </button>
+            </div>
+          </div>
+
+          <div class="video-stage__center" id="videoCenterCue">
+            <span class="mono-tag mono-tag--light">04:18 &middot; MILAN / KYOTO</span>
+            <h3>Form in Motion &mdash; Film</h3>
+            <p class="video-stage__hint">Tap or click anywhere on frame to play &middot; Move cursor for topography</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ASYMMETRIC PARALLAX LOOKBOOK -->
+    <section class="section lookbook" id="collection">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="mono-tag">01 // EDITORIAL LOOKBOOK</span>
+          <h2 class="section-title">
+            Tension between <em>volume</em> and restraint.
+          </h2>
+          <p class="section-desc">
+            Each garment is cut from a single continuous pattern block, allowing gravity and stride to define the silhouette.
+          </p>
+        </div>
+
+        <div class="lookbook-grid">
+          <article class="look-card look-card--left" data-parallax="-0.06" data-reveal>
+            <div class="look-card__frame">
+              <div class="look-card__img-wrap" data-img-parallax="0.11">
+                <img
+                  src="assets/look-outerwear.jpg"
+                  alt="Structured matte black cropped wool jacket and wide-leg charcoal pleated trousers"
+                  loading="lazy"
+                />
+              </div>
+              <button class="look-card__quick" data-quick-view="cropped-wool-jacket">
+                Quick View +
+              </button>
+            </div>
+            <div class="look-card__info">
+              <div class="look-card__top">
+                <span class="mono-tag">LOOK 01 &mdash; OUTERWEAR</span>
+                <span class="look-card__price">&euro;890</span>
+              </div>
+              <h3 class="look-card__title">Kuro Cropped Box Jacket</h3>
+              <p class="look-card__spec">420gsm Double-Faced Wool &middot; Horn Hardware</p>
+              <div class="look-card__cta-row">
+                <button type="button" class="btn-pill" data-quick-view="cropped-wool-jacket">Quick View</button>
+                <button type="button" class="btn-pill btn-pill--dark" data-add-bag="cropped-wool-jacket">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="look-card look-card--right" data-parallax="0.08" data-reveal style="--reveal-delay: 120ms">
+            <div class="look-card__frame">
+              <div class="look-card__img-wrap" data-img-parallax="-0.11">
+                <img
+                  src="assets/look-knitwear.jpg"
+                  alt="Sculptural ivory ribbed cashmere turtleneck knit sweater"
+                  loading="lazy"
+                />
+              </div>
+              <button class="look-card__quick" data-quick-view="ribbed-cashmere-knit">
+                Quick View +
+              </button>
+            </div>
+            <div class="look-card__info">
+              <div class="look-card__top">
+                <span class="mono-tag">LOOK 02 &mdash; KNITWEAR</span>
+                <span class="look-card__price">&euro;640</span>
+              </div>
+              <h3 class="look-card__title">Sora Sculpted Rib Turtleneck</h3>
+              <p class="look-card__spec">100% Inner Mongolian Cashmere &middot; 5-Gauge</p>
+              <div class="look-card__cta-row">
+                <button type="button" class="btn-pill" data-quick-view="ribbed-cashmere-knit">Quick View</button>
+                <button type="button" class="btn-pill btn-pill--dark" data-add-bag="ribbed-cashmere-knit">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: STICKY SCROLL SILHOUETTE STUDY -->
+    <section class="section study" id="silhouette">
+      <div class="container study__grid">
+        <div class="study__sticky">
+          <div class="study__sticky-inner">
+            <span class="mono-tag">02 // SILHOUETTE STUDY</span>
+            <h2 class="study__heading">
+              Three studies in <em>architectural</em> drape.
+            </h2>
+
+            <div class="study__panel" id="studyPanel">
+              <div class="study__step-meta">
+                <span class="study__index" id="studyIndex">01</span>
+                <span class="study__total">/ 03</span>
+              </div>
+              <h3 class="study__chapter-title" id="studyTitle">Fluid Belted Proportion</h3>
+              <p class="study__chapter-copy" id="studyCopy">
+                Deep knife pleats release from an elongated waist tie, creating kinetic air pockets that expand with every step.
+              </p>
+
+              <div class="study__specs">
+                <div class="spec-row">
+                  <span>Weight</span>
+                  <strong id="studyWeight">310 GSM Silk-Wool</strong>
+                </div>
+                <div class="spec-row">
+                  <span>Origin</span>
+                  <strong id="studyOrigin">Bishu Mill, Japan</strong>
+                </div>
+                <div class="spec-row">
+                  <span>Construction</span>
+                  <strong id="studyConstruct">Unlined French Seam</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="study__indicators" aria-hidden="true">
+              <span class="study__dot is-active" data-dot="0"></span>
+              <span class="study__dot" data-dot="1"></span>
+              <span class="study__dot" data-dot="2"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="study__frames">
+          <article
+            class="study-frame"
+            data-study-step="0"
+            data-title="Fluid Belted Proportion"
+            data-copy="Deep knife pleats release from an elongated waist tie, creating kinetic air pockets that expand with every step."
+            data-weight="310 GSM Silk-Wool"
+            data-origin="Bishu Mill, Japan"
+            data-construct="Unlined French Seam"
+          >
+            <div class="study-frame__media" data-img-parallax="0.1">
+              <img
+                src="assets/look-silhouette.jpg"
+                alt="Flowing slate-grey pleated silk-wool belted coat in motion"
+                loading="lazy"
+              />
+            </div>
+            <div class="study-frame__caption">
+              <span class="mono-tag">STUDY 01</span>
+              <span>Vesper Pleated Trench &mdash; Slate</span>
+            </div>
+            <div class="study-frame__mobile-meta">
+              <h4>01 / Fluid Belted Proportion</h4>
+              <p>Deep knife pleats release from an elongated waist tie, creating kinetic air pockets that expand with every step.</p>
+              <span class="mono-tag">310 GSM Silk-Wool &middot; Bishu Mill, Japan</span>
+            </div>
+          </article>
+
+          <article
+            class="study-frame"
+            data-study-step="1"
+            data-title="Monolithic Shoulder Line"
+            data-copy="Extended natural shoulders and a low two-button stance anchor the torso with quiet rigor and clean vertical fall."
+            data-weight="390 GSM Virgin Wool"
+            data-origin="Biella, Italy"
+            data-construct="Full Floating Horsehair Canvas"
+          >
+            <div class="study-frame__media" data-img-parallax="0.1">
+              <img
+                src="assets/look-tailoring.jpg"
+                alt="Double-breasted espresso brown virgin wool architectural blazer"
+                loading="lazy"
+              />
+            </div>
+            <div class="study-frame__caption">
+              <span class="mono-tag">STUDY 02</span>
+              <span>Brera Double-Breasted Blazer &mdash; Espresso</span>
+            </div>
+            <div class="study-frame__mobile-meta">
+              <h4>02 / Monolithic Shoulder Line</h4>
+              <p>Extended natural shoulders and a low two-button stance anchor the torso with quiet rigor and clean vertical fall.</p>
+              <span class="mono-tag">390 GSM Virgin Wool &middot; Biella, Italy</span>
+            </div>
+          </article>
+
+          <article
+            class="study-frame"
+            data-study-step="2"
+            data-title="Tactile Negative Space"
+            data-copy="Dropped saddle sleeves and lofty 5-gauge ribbing frame the collarbone without tension, softening winter volume."
+            data-weight="520 GSM Combed Cashmere"
+            data-origin="Kyoto Knit Studio"
+            data-construct="Whole-Garment Seamless Link"
+          >
+            <div class="study-frame__media" data-img-parallax="0.1">
+              <img
+                src="assets/look-knitwear.jpg"
+                alt="Heavyweight ivory ribbed cashmere sweater detail"
+                loading="lazy"
+              />
+            </div>
+            <div class="study-frame__caption">
+              <span class="mono-tag">STUDY 03</span>
+              <span>Sora Sculpted Rib Turtleneck &mdash; Ivory</span>
+            </div>
+            <div class="study-frame__mobile-meta">
+              <h4>03 / Tactile Negative Space</h4>
+              <p>Dropped saddle sleeves and lofty 5-gauge ribbing frame the collarbone without tension, softening winter volume.</p>
+              <span class="mono-tag">520 GSM Combed Cashmere &middot; Kyoto Knit Studio</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FULL-BLEED ATELIER PARALLAX INTERLUDE -->
+    <section class="atelier" id="atelier">
+      <div class="atelier__bg" data-parallax="0.24" data-parallax-scale="1.08">
+        <img
+          src="assets/atelier-textile.jpg"
+          alt="Macro textile study of raw Japanese wool and hand-stitched lapels"
+          loading="lazy"
+        />
+        <div class="atelier__scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container atelier__content">
+        <div class="atelier__header" data-reveal>
+          <span class="mono-tag mono-tag--light">03 // MATERIAL ARCHIVE</span>
+          <h2 class="atelier__title">
+            Woven in Kyoto.<br />
+            <em>Tailored in Milan.</em>
+          </h2>
+          <p class="atelier__subtitle">
+            We partner exclusively with third-generation shuttle-loom weavers and zero-waste pattern makers to ensure every seam ages with character.
+          </p>
+        </div>
+
+        <div class="atelier__pillars">
+          <div class="pillar-card" data-reveal style="--reveal-delay: 0ms">
+            <span class="mono-tag mono-tag--light">01 / FABRICATION</span>
+            <h3>Deadstock &amp; Shuttle Wool</h3>
+            <p>Slow-woven on vintage wooden looms in Bishu for unmatched density, breathability, and natural crease recovery.</p>
+          </div>
+          <div class="pillar-card" data-reveal style="--reveal-delay: 110ms">
+            <span class="mono-tag mono-tag--light">02 / PATTERNING</span>
+            <h3>Kinetic Gusset Architecture</h3>
+            <p>Underarm diamond gussets and articulated elbows allow structured outerwear to move effortlessly without pulling.</p>
+          </div>
+          <div class="pillar-card" data-reveal style="--reveal-delay: 220ms">
+            <span class="mono-tag mono-tag--light">03 / LONGEVITY</span>
+            <h3>Lifetime Atelier Care</h3>
+            <p>Every numbered garment includes complimentary re-lining, horn button replacement, and steam pressing in Milan or Kyoto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: SHOPPABLE CAPSULE COLLECTION -->
+    <section class="section capsule" id="capsule">
+      <div class="container">
+        <div class="capsule__bar" data-reveal>
+          <div>
+            <span class="mono-tag">04 // CAPSULE 04 RELEASE</span>
+            <h2 class="section-title">Selected <em>Garments</em></h2>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter garments by category">
+            <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All Pieces</button>
+            <button class="filter-btn" data-filter="outerwear" role="tab" aria-selected="false">Outerwear</button>
+            <button class="filter-btn" data-filter="tailoring" role="tab" aria-selected="false">Tailoring</button>
+            <button class="filter-btn" data-filter="knitwear" role="tab" aria-selected="false">Knitwear</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-category="outerwear" data-reveal>
+            <div class="product-card__media">
+              <img src="assets/look-outerwear.jpg" alt="Kuro Cropped Box Jacket" loading="lazy" />
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__row">
+                <h3>Kuro Cropped Box Jacket</h3>
+                <span>&euro;890</span>
+              </div>
+              <p class="product-card__meta">Obsidian Black &middot; 420gsm Wool</p>
+              <div class="product-card__actions">
+                <button type="button" class="btn-pill" data-quick-view="cropped-wool-jacket">Quick View</button>
+                <button type="button" class="btn-pill btn-pill--dark" data-add-bag="cropped-wool-jacket">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="tailoring" data-reveal style="--reveal-delay: 80ms">
+            <div class="product-card__media">
+              <img src="assets/look-tailoring.jpg" alt="Brera Double-Breasted Blazer" loading="lazy" />
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__row">
+                <h3>Brera Double-Breasted Blazer</h3>
+                <span>&euro;1,120</span>
+              </div>
+              <p class="product-card__meta">Roasted Espresso &middot; Virgin Wool</p>
+              <div class="product-card__actions">
+                <button type="button" class="btn-pill" data-quick-view="brera-blazer">Quick View</button>
+                <button type="button" class="btn-pill btn-pill--dark" data-add-bag="brera-blazer">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="knitwear" data-reveal style="--reveal-delay: 160ms">
+            <div class="product-card__media">
+              <img src="assets/look-knitwear.jpg" alt="Sora Sculpted Rib Turtleneck" loading="lazy" />
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__row">
+                <h3>Sora Sculpted Rib Turtleneck</h3>
+                <span>&euro;640</span>
+              </div>
+              <p class="product-card__meta">Raw Ivory &middot; 5-Gauge Cashmere</p>
+              <div class="product-card__actions">
+                <button type="button" class="btn-pill" data-quick-view="ribbed-cashmere-knit">Quick View</button>
+                <button type="button" class="btn-pill btn-pill--dark" data-add-bag="ribbed-cashmere-knit">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="outerwear" data-reveal style="--reveal-delay: 240ms">
+            <div class="product-card__media">
+              <img src="assets/look-silhouette.jpg" alt="Vesper Pleated Belted Coat" loading="lazy" />
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__row">
+                <h3>Vesper Pleated Belted Coat</h3>
+                <span>&euro;1,380</span>
+              </div>
+              <p class="product-card__meta">Mineral Slate &middot; Silk-Wool Gabardine</p>
+              <div class="product-card__actions">
+                <button type="button" class="btn-pill" data-quick-view="vesper-coat">Quick View</button>
+                <button type="button" class="btn-pill btn-pill--dark" data-add-bag="vesper-coat">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: PRIVATE SALON & NEWSLETTER -->
+    <section class="section salon" id="journal">
+      <div class="container salon__grid">
+        <div class="salon__visual" data-parallax="-0.05" data-reveal>
+          <div class="salon__img-frame" data-img-parallax="0.09">
+            <img src="assets/hero.jpg" alt="Maison Kova travertine coat editorial detail" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="salon__content" data-reveal style="--reveal-delay: 120ms">
+          <span class="mono-tag">05 // PRIVATE ARCHIVE DISPATCH</span>
+          <h2 class="section-title">Receive early access to <em>numbered</em> editions.</h2>
+          <p class="section-desc">
+            Private salon appointments in Milan, Kyoto, and Paris, alongside textile essays and capsule release dates.
+          </p>
+
+          <form class="salon-form" id="newsletterForm">
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input
+              type="email"
+              id="newsletterEmail"
+              name="email"
+              placeholder="name@domain.com"
+              autocomplete="email"
+              inputmode="email"
+              required
+            />
+            <button type="submit" class="btn btn--primary">Request Access</button>
+          </form>
+          <p class="salon-form__status" id="newsletterStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <span class="brand-logo__main">MAISON KOVA</span>
+        <p>Architectural garments shaped by gravity, natural fiber, and disciplined silence.</p>
+      </div>
+
+      <div>
+        <span class="mono-tag">NAVIGATION</span>
+        <ul class="footer-list">
+          <li><a href="#collection">Lookbook 04</a></li>
+          <li><a href="#silhouette">Silhouette Study</a></li>
+          <li><a href="#atelier">The Atelier</a></li>
+          <li><a href="#capsule">Shop Capsule</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <span class="mono-tag">ATELIERS</span>
+        <ul class="footer-list">
+          <li>Via Solferino 18, 20121 Milano</li>
+          <li>Nakagyo-ku, Kyoto 604-8006</li>
+          <li>Rue Charlot 44, 75003 Paris</li>
+        </ul>
+      </div>
+
+      <div class="site-footer__top">
+        <span class="mono-tag">ELEVATION</span>
+        <a href="#hero" class="back-top-btn">Return to Top &uarr;</a>
+      </div>
+    </div>
+
+    <div class="container site-footer__bottom">
+      <span>&copy; 2026 MAISON KOVA S.R.L.</span>
+      <span class="mono-tag">COLLECTION 04 // KINETIC FORM</span>
+    </div>
+  </footer>
+
+  <!-- SHOPPING BAG DRAWER -->
+  <aside class="bag-drawer" id="bagDrawer" aria-hidden="true" aria-label="Shopping bag">
+    <div class="bag-drawer__backdrop" data-close-bag></div>
+    <div class="bag-drawer__panel">
+      <div class="bag-drawer__head">
+        <div>
+          <span class="mono-tag">YOUR SELECTION</span>
+          <h2>Shopping Bag</h2>
+        </div>
+        <button class="icon-close" data-close-bag aria-label="Close shopping bag">&times;</button>
+      </div>
+
+      <div class="bag-drawer__shipping">
+        <span id="shippingText">Complimentary express courier on orders over &euro;1,000</span>
+        <div class="shipping-meter">
+          <div class="shipping-meter__fill" id="shippingFill"></div>
+        </div>
+      </div>
+
+      <div class="bag-drawer__items" id="bagItems"></div>
+
+      <div class="bag-drawer__foot">
+        <div class="bag-drawer__subtotal">
+          <span>Subtotal</span>
+          <strong id="bagSubtotal">&euro;0</strong>
+        </div>
+        <button class="btn btn--primary btn--full" id="checkoutBtn">Proceed to Private Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- QUICK VIEW MODAL / MOBILE BOTTOM SHEET -->
+  <div class="modal" id="quickViewModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__card">
+      <button class="icon-close modal__close" data-close-modal aria-label="Close garment details">&times;</button>
+      <div class="modal__media">
+        <img id="modalImage" src="" alt="" />
+      </div>
+      <div class="modal__body">
+        <span class="mono-tag" id="modalCategory">OUTERWEAR</span>
+        <h2 id="modalTitle">Garment Name</h2>
+        <p class="modal__price" id="modalPrice">&euro;0</p>
+        <p class="modal__desc" id="modalDesc"></p>
+
+        <div class="modal__sizes">
+          <span class="mono-tag">SELECT SIZE</span>
+          <div class="size-pills" id="sizePills">
+            <button type="button" class="size-pill" data-size="XS">XS</button>
+            <button type="button" class="size-pill is-selected" data-size="S">S</button>
+            <button type="button" class="size-pill" data-size="M">M</button>
+            <button type="button" class="size-pill" data-size="L">L</button>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn--primary btn--full" id="modalAddBtn">Add to Bag</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRAPHICAL CONTEXTUAL CURSOR -->
+  <div class="custom-cursor" id="customCursor" aria-hidden="true">
+    <div class="custom-cursor__graphic">
+      <span class="custom-cursor__dot"></span>
+      <svg class="custom-cursor__ring" viewBox="0 0 64 64" fill="none">
+        <circle class="cursor-ring-main" cx="32" cy="32" r="20" stroke="currentColor" stroke-width="1.15" />
+        <circle class="cursor-ring-topo cursor-ring-topo--1" cx="32" cy="32" r="25" stroke="currentColor" stroke-width="0.75" stroke-dasharray="3 4" />
+        <path class="cursor-ring-topo cursor-ring-topo--2" d="M32 6C44 8 56 18 57 32C58 46 45 57 31 56C17 55 7 44 8 30C9 17 20 5 32 6Z" stroke="currentColor" stroke-width="0.8" />
+        <path class="cursor-cross" d="M32 4V11M32 53V60M4 32H11M53 32H60" stroke="currentColor" stroke-width="1" />
+      </svg>
+    </div>
+    <span class="custom-cursor__label" id="customCursorLabel">[ SCROLL ]</span>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
